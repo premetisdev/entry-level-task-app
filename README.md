@@ -109,6 +109,7 @@ To use the application:
 
 - **Frontend:** React
 - **Backend:** Java, Spring Boot
+- **Database** H2 Database
 - **Version Control:** Git
 
 ## Notes
